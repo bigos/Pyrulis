@@ -1,9 +1,25 @@
 #!/usr/bin/env ruby
 
-def main()
+def main
   puts 'Reloading lisp projects'
 
+  lisp_folder = "/home/#{ENV['USER']}/Programming/Lisp"
+  my_projects = ["clops-gui",
+                 "basic-editor",
+                 "demo-morphenator",
+                 "basic-editor-morph",
+                 "basic-morphenator",
+                 "morphenator-core"]
+  Dir.chdir lisp_folder
+
+  my_projects.each do |pf|
+    Dir.chdir File.join(lisp_folder, pf)
+    puts ''
+    p Dir.pwd
+
+    puts  `git status`
+  end
 
 end
 
-main()
+main
