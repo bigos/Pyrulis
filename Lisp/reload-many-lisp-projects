@@ -15,9 +15,13 @@ def main
   my_projects.each do |pf|
     Dir.chdir File.join(lisp_folder, pf)
     puts ''
+    puts '!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!'
     p Dir.pwd
-
-    puts  `git status`
+    system('git fetch --all -v')
+    # output1 = `git fetch --all -v`
+    # p output1
+    output2 = `git status`
+    puts output2
   end
 
 end
