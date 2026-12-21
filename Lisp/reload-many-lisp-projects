@@ -1,0 +1,9 @@
+#!/usr/bin/env ruby
+
+def main()
+  puts 'Reloading lisp projects'
+
+
+end
+
+main()
