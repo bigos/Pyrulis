@@ -17,11 +17,11 @@ def main
     puts ''
     puts '!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!'
     p Dir.pwd
-    system('git fetch --all -v')
+    system('git fetch --all')
     # output1 = `git fetch --all -v`
     # p output1
     output2 = `git status`
-    puts output2
+    p output2.split("\n").join(', ')
   end
 
 end
